@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi, I'm Ansel Brown
 
-<!--
-**nvstorm/nvstorm** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Chief Creative Officer and Chief Strategist at [nvisionative](https://nvisionative.com), an advertising, digital marketing, and web development agency.
 
-Here are some ideas to get you started:
+I also record and perform country music with ABM Records.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I work on
+
+- Brand strategy and creative direction
+- Digital marketing and advertising campaigns
+- Websites and web applications for our clients
+- Building practical tools with Grok
+
+## Find me
+
+- Agency: [nvisionative.com](https://nvisionative.com)
+- X: [@anselbrown](https://x.com/anselbrown)
